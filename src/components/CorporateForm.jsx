@@ -1,5 +1,5 @@
 import React, { useState } from 'react';
-import './CorporateForm.css';
+import './corporateform.css';
 
 const CorporateTrainingForm = ({onclose}) => {
   const [formData, setFormData] = useState({
@@ -45,7 +45,7 @@ const CorporateTrainingForm = ({onclose}) => {
   const handleSubmit = (e) => {
     e.preventDefault();
     console.log('Submitted Data:', formData);
-    setShowModal(false);
+    onclose();
   };
 
  
