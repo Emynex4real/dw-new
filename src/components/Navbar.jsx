@@ -3,7 +3,7 @@ import { Link } from 'react-router-dom';
 
 function Navbar({ handleHideMenu, menuOpen }) {
   return (
-    <nav className={`${menuOpen ? 'show fade-up' : ''}`}>
+    <nav className={`${menuOpen ? 'show fade-up' : ''} `}>
       <ul className='navbar'>
         <li onClick={handleHideMenu}>
           <Link className={`${window.location.pathname === '/' ? 'active' : ''}`} to="/">HOME</Link>
